@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0f0f13"
+    android:padding="16dp">
+
+    <!-- Display -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_bg"
+        android:padding="32dp"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/tv_sw_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="#f0f0f5"
+            android:textSize="56sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:letterSpacing="-0.05"/>
+
+        <TextView
+            android:id="@+id/tv_sw_ms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=".000"
+            android:textColor="#7c6fff"
+            android:textSize="26sp"
+            android:fontFamily="monospace"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STOPWATCH"
+            android:textColor="#8888aa"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <!-- Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp"
+        android:weightSum="3">
+
+        <Button
+            android:id="@+id/btn_start_pause"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_weight="1.2"
+            android:layout_marginEnd="8dp"
+            android:text="Start"
+            android:textColor="#0f0f13"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#00d4aa"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btn_lap"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_weight="0.9"
+            android:layout_marginEnd="8dp"
+            android:text="Lap"
+            android:textColor="#7c6fff"
+            android:textSize="15sp"
+            android:backgroundTint="#22222e"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btn_reset"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_weight="0.9"
+            android:text="Reset"
+            android:textColor="#f0f0f5"
+            android:textSize="15sp"
+            android:backgroundTint="#22222e"
+            android:stateListAnimator="@null"/>
+    </LinearLayout>
+
+    <!-- Laps -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LAP TIMES"
+        android:textColor="#8888aa"
+        android:textSize="11sp"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="10dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/lap_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+    </ScrollView>
+
+</LinearLayout>
